@@ -1,0 +1,403 @@
+:root {
+    --beijing-shen: #0a1024;
+    --beijing-qian: #131b36;
+    --kapian: rgba(23, 32, 60, 0.78);
+    --biankuang: rgba(120, 150, 220, 0.16);
+    --zhuse: #7c9cff;
+    --zhuse-liang: #a5b8ff;
+    --qingse: #38e0c8;
+    --jinse: #f5c46b;
+    --hongse: #ff7a7a;
+    --lvse: #4ade80;
+    --wenzi: #e8edff;
+    --wenzi-ci: #97a3c9;
+    --dengkuan: 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    color: var(--wenzi);
+    background:
+        radial-gradient(circle at 12% -8%, rgba(124, 156, 255, 0.35) 0%, transparent 46%),
+        radial-gradient(circle at 88% 4%, rgba(56, 224, 200, 0.16) 0%, transparent 42%),
+        linear-gradient(165deg, var(--beijing-shen) 0%, #0d1430 52%, #0a1024 100%);
+    background-attachment: fixed;
+}
+
+.yemian {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 34px 24px 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.dingbu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.biaoshi {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.tubiao {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    color: #0a1024;
+    background: linear-gradient(135deg, var(--qingse) 0%, var(--zhuse) 100%);
+    box-shadow: 0 10px 24px rgba(124, 156, 255, 0.3);
+}
+
+.dingbu h1 {
+    margin: 0;
+    font-size: 25px;
+    letter-spacing: 0.4px;
+}
+
+.fubiaoti {
+    margin: 5px 0 0;
+    font-size: 13px;
+    color: var(--wenzi-ci);
+}
+
+.anniu {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 38px;
+    padding: 0 16px;
+    border-radius: 10px;
+    border: 1px solid var(--biankuang);
+    background: rgba(30, 40, 74, 0.72);
+    color: var(--wenzi);
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+}
+
+.anniu:hover {
+    background: rgba(40, 54, 98, 0.9);
+    border-color: rgba(124, 156, 255, 0.42);
+}
+
+.anniu:active {
+    transform: scale(0.97);
+}
+
+.anniu:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.anniu.zhuan {
+    height: 42px;
+    padding: 0 22px;
+    border: none;
+    color: #071022;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--qingse) 0%, var(--zhuse) 100%);
+    box-shadow: 0 10px 24px rgba(88, 172, 255, 0.28);
+}
+
+.tongji {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+.tongjika {
+    padding: 15px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--biankuang);
+    background: linear-gradient(160deg, rgba(32, 44, 84, 0.78), rgba(19, 27, 54, 0.72));
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.tongjibiaoti {
+    font-size: 12.5px;
+    color: var(--wenzi-ci);
+    letter-spacing: 0.3px;
+}
+
+.tongjizhi {
+    font-size: 21px;
+    font-weight: 650;
+    color: #ffffff;
+}
+
+.lianggong {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 14px;
+}
+
+@media (max-width: 900px) {
+    .lianggong {
+        grid-template-columns: 1fr;
+    }
+}
+
+.kapian {
+    padding: 20px 22px;
+    border-radius: 16px;
+    border: 1px solid var(--biankuang);
+    background: var(--kapian);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 14px 34px rgba(4, 9, 24, 0.35);
+}
+
+.kapianbiaoti {
+    margin: 0;
+    font-size: 15.5px;
+    letter-spacing: 0.3px;
+}
+
+.kapianshuoming {
+    margin: 8px 0 0;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--wenzi-ci);
+}
+
+.wajuebiaodan {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.shurukuang {
+    flex: 1 1 240px;
+    min-width: 180px;
+    height: 42px;
+    padding: 0 14px;
+    border-radius: 10px;
+    border: 1px solid var(--biankuang);
+    background: rgba(10, 16, 36, 0.72);
+    color: var(--wenzi);
+    font-size: 13.5px;
+    outline: none;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.shurukuang::placeholder {
+    color: #66719a;
+}
+
+.shurukuang:focus {
+    border-color: rgba(124, 156, 255, 0.6);
+    box-shadow: 0 0 0 3px rgba(124, 156, 255, 0.16);
+}
+
+.tishi {
+    margin-top: 14px;
+    padding: 10px 13px;
+    border-radius: 10px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    border-left: 3px solid var(--zhuse);
+    background: rgba(124, 156, 255, 0.12);
+    color: var(--zhuse-liang);
+}
+
+.tishi.cuowu {
+    border-left-color: var(--hongse);
+    background: rgba(255, 122, 122, 0.12);
+    color: #ffb3b3;
+}
+
+.tishi.jinxing {
+    border-left-color: var(--jinse);
+    background: rgba(245, 196, 107, 0.12);
+    color: var(--jinse);
+}
+
+.jianyan {
+    margin-top: 16px;
+    min-height: 48px;
+}
+
+.jielun {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13.5px;
+    font-weight: 550;
+}
+
+.jielun.chenggong {
+    color: var(--lvse);
+}
+
+.jielun.shibai {
+    color: var(--hongse);
+}
+
+.zhuangtaidian {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: currentColor;
+    box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.16);
+}
+
+.jielun.shibai .zhuangtaidian {
+    box-shadow: 0 0 0 4px rgba(255, 122, 122, 0.16);
+}
+
+.wenti {
+    margin: 12px 0 0;
+    padding-left: 18px;
+    font-size: 12.5px;
+    line-height: 1.8;
+    color: #ffb3b3;
+}
+
+.liebiaotou {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.shuliang {
+    font-size: 12.5px;
+    color: var(--wenzi-ci);
+}
+
+.liebiao {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.qukuaika {
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--biankuang);
+    background: linear-gradient(150deg, rgba(28, 38, 72, 0.86), rgba(16, 23, 46, 0.82));
+    animation: danru 0.4s ease both;
+}
+
+.qukuaika.zuixin {
+    border-color: rgba(56, 224, 200, 0.4);
+    box-shadow: 0 0 0 1px rgba(56, 224, 200, 0.12), 0 12px 26px rgba(6, 12, 28, 0.4);
+}
+
+.kuaitou {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.gaodu {
+    font-family: var(--dengkuan);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--qingse);
+}
+
+.biaoqian {
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    background: rgba(56, 224, 200, 0.14);
+    color: var(--qingse);
+    border: 1px solid rgba(56, 224, 200, 0.3);
+}
+
+.shijian {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--wenzi-ci);
+}
+
+.shuju {
+    margin: 11px 0 13px;
+    font-size: 14px;
+    line-height: 1.6;
+    word-break: break-all;
+}
+
+.ziduan {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px 18px;
+    margin: 0;
+}
+
+.ziduan div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.ziduan dt {
+    font-size: 11.5px;
+    color: var(--wenzi-ci);
+    letter-spacing: 0.3px;
+}
+
+.ziduan dd {
+    margin: 0;
+    font-family: var(--dengkuan);
+    font-size: 12px;
+    color: #cdd8ff;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ziduan dd.hash {
+    cursor: pointer;
+}
+
+.ziduan dd.hash:hover {
+    color: var(--qingse);
+}
+
+.kongzhuangtai {
+    margin: 6px 0;
+    font-size: 13px;
+    color: var(--wenzi-ci);
+}
+
+.cuowu {
+    margin: 6px 0;
+    font-size: 13px;
+    color: #ffb3b3;
+    line-height: 1.6;
+}
+
+@keyframes danru {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}

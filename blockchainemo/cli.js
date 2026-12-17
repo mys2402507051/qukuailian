@@ -19,6 +19,8 @@ function cli(vorpal) {
     .show();
 }
 module.exports = cli;
+// 导出共用的区块链、P2P 实例与接口启动函数，供 index.js 使用
+module.exports.qukuai = { blockchain, p2p, initHttpServer };
 // 欢迎指令
 function welcome(vorpal) {
   vorpal.log("欢迎来到blockchain命令行界面");
